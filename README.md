@@ -15,7 +15,7 @@
 
 HTRU2 je skup podataka koji sadrži kandidate za pulsare prikupljene tokom istraživanja [High Time Resolution Universe Survey (South)](https://ui.adsabs.harvard.edu/abs/2010MNRAS.409..619K/abstract).  
 
-Pulsari su vrsta neutronskih zvezda koje veoma brzo rotiraju i emituju radio-zračenje. Tokom rotacije, snop zračenja pulsara prelazi preko neba. Kada je snop usmeren ka Zemlji, radio-teleskop može da registruje signal. Pošto se pulsar stalno okreće, ovaj signal se periodično ponavlja, pa se pulsari pronalaze traženjem periodičnih radio-signala.  
+Pulsari$^{[1]}$ su vrsta neutronskih zvezda koje veoma brzo rotiraju i emituju radio-zračenje. Tokom rotacije, snop zračenja pulsara prelazi preko neba. Kada je snop usmeren ka Zemlji, radio-teleskop može da registruje signal. Pošto se pulsar stalno okreće, ovaj signal se periodično ponavlja, pa se pulsari pronalaze traženjem periodičnih radio-signala.  
 Potencijalno detektovan signal naziva se kandidat za pulsar. Međutim, većina detektovanih signala zapravo ne potiče od pulsara, već od radiofrekventnih smetnji (RFI) i različitih vrsta šuma. Zbog toga je pronalaženje pravih pulsara među velikim brojem kandidata težak zadatak.
 
 ## Podaci
@@ -40,6 +40,14 @@ Preostale četiri promenljive dobijene su na sličan način iz DM-SNR krive.
 Ukupan broj detekcija: 17.898  
 Pozitivne detekcije (pulsari): 1.639  
 Negativne detekcije (šum): 16.259
+
+## Reference
+
+[1] 
+
+
+
+
 ## Uputstvo za pokretanje
 
 Notebook je u potpunosti automatizovan. Prilikom pokretanja nisu potrebne nikakve ručne intervencije, unošenje putanja niti preuzimanje dodatnih paketa unutar samih ćelija.
