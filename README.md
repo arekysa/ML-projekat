@@ -43,7 +43,7 @@ Negativne detekcije (šum): 16.259
 
 ## Reference
 
-[1] https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-pulsars/
+[1] https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-pulsars/  
 [2] https://ui.adsabs.harvard.edu/abs/2026AAS...24830503C/abstract
 
 
