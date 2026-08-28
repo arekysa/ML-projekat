@@ -35,26 +35,26 @@ Kernel → Restart & Run All
 
 ## Podaci
 
-Podaci korišćeni u ovom projektu potiču iz javno dostupnog skupa podataka [HTRU2 - UCI Machine ](https://archive.ics.uci.edu/dataset/372/htru2), 
+Podaci korišćeni u ovom projektu potiču iz javno dostupnog skupa podataka [HTRU2 - UCI Machine ](https://archive.ics.uci.edu/dataset/372/htru2).  
+Svaki kandidat opisan je pomoću 8 bezdimenzionih promenljivih. Prve četiri predstavljaju jednostavne statističke karakteristike dobijene iz integrisanog profila pulsa. Ovaj profil predstavlja niz kontinualnih vrednosti koje opisuju signal u zavisnosti od longitude/faze pulsa, pri čemu je signal usrednjen i po vremenu i po frekvenciji.  
+Preostale četiri promenljive dobijene su na sličan način iz DM-SNR krive.
+
+| Kolona  | Opis atributa                                   |
+| --------| ------------------------------------------------| 
+|    1    | Srednja vrednost integrisanog profila           | 
+|    2    | Standardna devijacija integrisanog profila      | 
+|    3    | Eksces kurtozisa integrisanog profila           | 
+|    4    | Asimetrija (skewness) integrisanog profila      |   
+|    5    | Srednja vrednost DM-SNR krive.                  | 
+|    6    | Standardna devijacija DM-SNR krive              | 
+|    7    | Eksces kurtozisa DM-SNR krive                   | 
+|    8    | Asimetrija (skewness) DM-SNR krive              | 
+|    9    | Ciljna klasaČ 1 za pulsare ili 0 za šum         | 
 
 
-### Format podataka:
-
-
-
-| Kolona  | Opis atributa                                       | Jedinica |
-| --------| --------------------------------------------------- | -------- |
-|    1    | Mean of the integrated profile                      | —        |
-|    2    | Standard deviation of the integrated profile        | dan      |
-|    3    | Excess kurtosis of the integrated profile           | μJy      |
-|    4    | Skewness of the integrated profile                  | μJy      |
-|    5    | Mean of the DM-SNR curve                            | —        |
-|    6    | Standard deviation of the DM-SNR curve              | μJy      |
-|    7    | Excess kurtosis of the DM-SNR curve.                | μJy      |
-|    8    | Skewness of the DM-SNR curve                        | —        |
-|    9    | Ciljna klasa: 1 za pulsar ili 0 za šum              | —        |
-
-
+Ukupan broj primera: 17.898  
+Pozitivni primeri (pulsari): 1.639  
+Negativni primeri (RFI/šum): 16.259
 
 ## Zavisnosti i automatsko testiranje
 
