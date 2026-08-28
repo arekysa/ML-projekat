@@ -15,14 +15,14 @@
 
 HTRU2 je skup podataka koji sadrži kandidate za pulsare prikupljene tokom istraživanja [High Time Resolution Universe Survey (South)](https://ui.adsabs.harvard.edu/abs/2010MNRAS.409..619K/abstract).  
 
-Pulsari$^{[1]}$ su vrsta neutronskih zvezda koje veoma brzo rotiraju i emituju radio-zračenje. Tokom rotacije, snop zračenja pulsara prelazi preko neba. Kada je snop usmeren ka Zemlji, radio-teleskop može da registruje signal. Pošto se pulsar stalno okreće, ovaj signal se periodično ponavlja, pa se pulsari pronalaze traženjem periodičnih radio-signala.  
+Pulsari[1] su vrsta neutronskih zvezda koje veoma brzo rotiraju i emituju radio-zračenje. Tokom rotacije, snop zračenja pulsara prelazi preko neba. Kada je snop usmeren ka Zemlji, radio-teleskop može da registruje signal. Pošto se pulsar stalno okreće, ovaj signal se periodično ponavlja, pa se pulsari pronalaze traženjem periodičnih radio-signala.  
 Potencijalno detektovan signal naziva se kandidat za pulsar. Međutim, većina detektovanih signala zapravo ne potiče od pulsara, već od radiofrekventnih smetnji (RFI) i različitih vrsta šuma. Zbog toga je pronalaženje pravih pulsara među velikim brojem kandidata težak zadatak.
 
 ## Podaci
 
 Podaci korišćeni u ovom projektu potiču iz javno dostupnog skupa podataka [HTRU2 - UCI Machine ](https://archive.ics.uci.edu/dataset/372/htru2).  
 Svaki kandidat opisan je pomoću 8 bezdimenzionih promenljivih. Prve četiri predstavljaju jednostavne statističke karakteristike dobijene iz integrisanog profila pulsa. Ovaj profil predstavlja niz kontinualnih vrednosti koje opisuju signal u zavisnosti od longitude/faze pulsa, pri čemu je signal usrednjen i po vremenu i po frekvenciji.  
-Preostale četiri promenljive dobijene su na sličan način iz DM-SNR krive.
+Preostale četiri promenljive dobijene su na sličan način iz DM-SNR krive[2]. 
 
 | Kolona  | Opis atributa                                   |
 | --------| ------------------------------------------------| 
@@ -43,8 +43,8 @@ Negativne detekcije (šum): 16.259
 
 ## Reference
 
-[1] 
-
+[1] https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-pulsars/
+[2] https://ui.adsabs.harvard.edu/abs/2026AAS...24830503C/abstract
 
 
 
