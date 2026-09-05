@@ -3,6 +3,7 @@ pandas
 
 matplotlib
 scikit-learn
+joblib
 
 pytest
 pylint
